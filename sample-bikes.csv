@@ -1,0 +1,6 @@
+Bike Number,Model,Status,Latitude,Longitude,Battery Level,Total Distance,Last Maintenance
+B101,Electric Pro,available,37.7749,-122.4194,85,1250.5,2024-08-15
+B102,Standard Classic,maintenance,37.7849,-122.4094,0,2105.8,2024-07-20
+B103,Electric Pro,available,37.7649,-122.4294,92,890.2,2024-08-10
+B104,Cargo,in_use,37.7549,-122.4394,45,3420.1,2024-06-30
+B105,Electric Lite,available,37.7949,-122.4094,78,1567.3,2024-08-05
